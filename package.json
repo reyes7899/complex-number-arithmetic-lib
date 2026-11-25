@@ -1,0 +1,17 @@
+{
+  "name": "complex-number-arithmetic-lib",
+  "version": "0.1.0",
+  "description": "Performs math on complex numbers stored as { re, im } object pairs.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {}
+}
