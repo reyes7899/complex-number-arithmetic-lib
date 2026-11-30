@@ -37,3 +37,10 @@ Many small programs need complex arithmetic but not a full numerical stack. This
 - `pow` with a zero base throws a `RangeError` unless the exponent is a positive real number, in which case it returns zero.
 - `sqrt` of zero returns zero.
 - The branch cut for `log` is along the negative real axis, so the imaginary part is in `(-pi, pi]`.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
